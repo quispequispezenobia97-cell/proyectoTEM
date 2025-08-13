@@ -1,0 +1,41 @@
+print("hola mundo desde phyton")
+# variables numericas
+edad = 25 #entero
+altura = 1.75  # float
+bandera = True # booleano0
+
+print("\nprint tradicional")
+print("..................")
+
+nombre = "bruno diaz" #string
+print("mi nombre es:", nombre)
+print("mi edad es:",edad)
+print("mi altura es:", altura)
+print("estoy vivo:",bandera)
+
+# segunda forma de imprimir
+
+
+print("\nprint moderno")
+print("..................")
+
+print(f"mi nombre: {nombre}")
+print(f"mi edad: {edad}")
+print(f"mi altura: {altura}")
+print(f"estoy vivo : {bandera}")
+
+# entrada de datos
+print("\nentrada de datos")
+print("...................")
+nombre = input("ingresa tu nombre:")
+edad = int (input("ingresa tu edad:"))
+altura = float(input("ingresa tu altura:"))
+bandera = input("estoy vivo? (true/flase):")
+
+print("\nprint moderno")
+print("..................")
+
+print(f"mi nombre: {nombre}")
+print(f"mi edad: {edad}")
+print(f"mi altura: {altura}")
+print(f"estoy vivo : {bandera}")
